@@ -14,7 +14,6 @@ mockups, and print-ready graphics for sublimation and tarpaulin production.
 | Project | What I built |
 | --- | --- |
 | [DocuDB](https://github.com/Jkyle101/DocuDB) | A document management system for organizing COPC requirements at Lapu-Lapu City College. |
-| SASOWeb | A student affairs portal for finding service information and submitting concerns to the Student Affairs and Services Office. |
 | [The Backyard Sports Center](https://github.com/Jkyle101/backyard) | A website for a local sports center, with pages for court booking, house rules, and paddle rentals. |
 | [LLCCWeb](https://github.com/Jkyle101/LLCCWeb) | A college website with pages for LLCC's academic departments. |
 | MGC&J Inventory Systems | Separate inventory systems for the printing and construction operations at MGC&J. |
