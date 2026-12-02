@@ -1,4 +1,4 @@
-# Hi, I'm Hunde Kyle Taghoy 👋
+# Hi, I'm Jhunde Kyle Taghoy 👋
 
 **Full-Stack Developer · Layout Artist**  
 Cebu, Philippines
