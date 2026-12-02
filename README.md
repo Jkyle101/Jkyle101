@@ -1,5 +1,10 @@
 ## Hi there 👋
+## Tech Stack
 
+![React](https://img.shields.io/badge/Frontend-React-blue?style=flat-square&logo=react)
+![PHP](https://img.shields.io/badge/Backend-PHP-blue?style=flat-square&logo=php)
+![MySQL](https://img.shields.io/badge/Database-MySQL-blue?style=flat-square&logo=mysql)
+![JavaScript](https://img.shields.io/badge/Language-JavaScript-blue?style=flat-square&logo=javascript)
 <!--
 **Jkyle101/Jkyle101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
